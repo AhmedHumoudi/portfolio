@@ -6,8 +6,10 @@ const skills = [
       "Rockwell Studio 5000",
       "PLCSIM",
       "WinCC HMI",
+      "SCADA",
+      "Variable Frequency Drives (VFD)",
       "PROFINET",
-      "LAD",
+      "Ladder Logic (LAD)",
       "Function Blocks",
       "PID Control",
     ],
@@ -20,10 +22,15 @@ const skills = [
       "Reinforcement Learning",
       "Control Systems",
       "Path Planning",
+      "Trajectory Planning",
+      "Inverse Kinematics",
       "ROS 2",
       "MATLAB",
       "Simulink",
-      "Gazebo"
+      "Moveit 2",
+      "Gazebo",
+      "CoppeliaSim",
+    
       
     ],
   },

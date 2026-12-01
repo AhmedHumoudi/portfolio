@@ -43,13 +43,7 @@ export default function Experience() {
     </p>
 
     <p className="text-slate-600 text-3xl leading-10 mt-6">
-      Gained hands-on experience in industrial automation using Siemens TIA Portal,
-      programming S7-1500 PLCs and configuring ET 200SP distributed I/O systems.
-      Developed and simulated PLC control logic using PLCSIM with LAD and Function
-      Block programming, working with both digital and analog I/O. Developed HMI
-      applications, configured PROFINET communication and hardware, and implemented
-      PID control for process automation applications. Used TIA Portal monitoring
-      and diagnostic tools to test, troubleshoot, and validate PLC programs.
+     Completed practical training in industrial automation, working with Siemens TIA Portal, S7-1500 PLCs, and ET 200SP distributed I/O systems. Programmed and simulated PLC control applications using LAD and Function Block programming, handling both digital and analog I/O. Configured PROFINET communication and hardware, developed HMI applications, and implemented PID control for process automation. Gained practical experience using TIA Portal monitoring and diagnostic tools to test PLC programs, troubleshoot faults, and validate system operation.
     </p>
 
   </div>
@@ -85,10 +79,7 @@ export default function Experience() {
               </p>
 
               <p className="text-slate-600 text-3xl leading-10 mt-6">
-                Designed and developed a Bluetooth-based alarm and tracking device
-                with real-time alert and location features, integrating embedded
-                hardware, firmware, and mobile connectivity to deliver a reliable
-                end-to-end system.
+                Conducted research and development for a Bluetooth-based safety device built around an nRF52 BLE microcontroller. My work involved researching the system requirements, designing a prototype PCB, and developing and testing embedded firmware to support button-triggered emergency alerts and continuous Bluetooth beacon location updates. I also worked on integrating the device with the company's React Native mobile application, which enabled emergency notifications and location sharing between the phone and the beacon. The project involved combining embedded hardware, firmware development, Bluetooth Low Energy communication, and mobile application integration to create an interconnected safety and location-tracking solution.
               </p>
 
             </div>

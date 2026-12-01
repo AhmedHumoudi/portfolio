@@ -28,7 +28,7 @@ export default function Hero() {
 
         {/* TITLE */}
         <p className="text-3xl md:text-4xl font-bold mb-5 text-slate-600 mb-6">
-          Robotics & Automation Systems Engineer
+          Automation & Robotics Systems Engineer
         </p>
         <p className="text-2xl md:text-3xl text-slate-600 mb-4">
   This portfolio expands on my CV, providing a more detailed view of my work, including projects, education, experience, and coursework, supported by photos and documents.
